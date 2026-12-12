@@ -1,29 +1,31 @@
 # Tropical Luxury Villa
 
-ap2332 與 OpenAI Codex 共同製作的 Blender 程序化建築專案。本專案含 AI 生成的程式碼、模型與渲染內容。
+[繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-![泳池與別墅](renders/Swimming_Pool.png)
+A procedural architecture project in Blender by ap2332 and OpenAI Codex. This project contains AI-generated code, models, and renders.
 
-[下載 Blender 專案](https://github.com/ap2332/blender1/releases/download/v1.0.0/Tropical_Luxury_Villa.blend) · [觀看或下載 15 秒運鏡](https://github.com/ap2332/blender1/releases/download/v1.0.0/Tropical_Luxury_Villa_Golden_Hour.mp4) · [六張成圖](renders/)
+![Pool and villa](renders/Swimming_Pool.png)
 
-## 檢視場景
+[Download the Blender project](https://github.com/ap2332/blender1/releases/download/v1.0.0/Tropical_Luxury_Villa.blend) · [Watch or download the 15-second camera move](https://github.com/ap2332/blender1/releases/download/v1.0.0/Tropical_Luxury_Villa_Golden_Hour.mp4) · [Six renders](renders/)
 
-以 Blender 5.3.1 開啟專案。場景包含兩層別墅、三間臥室、開放式客餐廳、無邊際泳池與熱帶庭園，使用程序化材質，無需下載外部素材。
+## Viewing the scene
 
-- 第 1–360 格為黃金時刻環繞運鏡，每秒 24 格。按數字鍵盤 0 切換攝影機視角，按空白鍵播放。
-- 跳至第 400 格可預覽夜間照明。此格位於影片範圍外。
-- 在「09 | Photography」集合選擇其他攝影機，按 Ctrl + 數字鍵盤 0 切換構圖。
+Open the project in Blender 5.3.1. The scene includes a two-story villa, three bedrooms, an open-plan living and dining area, an infinity pool, and a tropical garden. It uses procedural materials, with no external assets to download.
 
-## 重建
+- Frames 1–360 are a golden-hour camera orbit at 24 fps. Press Numpad 0 for the camera view and Space to play.
+- Jump to frame 400 to preview nighttime lighting. This frame is outside the video range.
+- Select another camera in the “09 | Photography” collection and press Ctrl + Numpad 0 to switch compositions.
 
-把腳本放進獨立的空資料夾，於該目錄執行以下指令。腳本會寫入同名檔案，請先備份修改過的版本。
+## Rebuilding
+
+Put the script in a separate empty folder and run the following command there. The script overwrites files with the same names; back up modified versions first.
 
 ```sh
 blender -b --factory-startup -P Blender_Build_Script.py -- build
 ```
 
-移除最後的 `-- build` 可一併輸出六張 1920 × 1080 PNG。腳本建立運鏡關鍵格，影片另由 Cycles 逐格渲染並編成 H.264。發行版影片使用 12 採樣與 OptiX 降噪，專案預設為 96 採樣。
+Remove the final `-- build` to also export six 1920 × 1080 PNGs. The script creates the camera keyframes; the video is rendered frame by frame in Cycles and encoded as H.264. The release video uses 12 samples and OptiX denoising; the project defaults to 96 samples.
 
-## 授權
+## License
 
-[Apache 2.0 與 No Attribution 額外許可](LICENSE.md)
+[Apache 2.0 with the additional No Attribution permission](LICENSE.md)

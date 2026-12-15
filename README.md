@@ -28,6 +28,6 @@ Remove the final `-- build` to also export six 1920 × 1080 PNGs. The script cre
 
 ## License
 
-[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)
+[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) OR [CC0-1.0](LICENSE-cc0.md)
 
-This dual license applies only to original material that https://github.com/ap2332 has the right to license. Third-party code, data, assets, and notices retain their existing terms.
+These licensing options apply only to original material that https://github.com/ap2332 has the right to license. Third-party code, data, assets, and notices retain their existing terms.

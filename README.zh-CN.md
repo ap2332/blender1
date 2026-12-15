@@ -28,4 +28,4 @@ blender -b --factory-startup -P Blender_Build_Script.py -- build
 
 ## 许可
 
-[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)
+[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) OR [CC0-1.0](LICENSE-cc0.md)

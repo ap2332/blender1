@@ -1,5 +1,6 @@
 # Tropical Luxury Villa 1.0.0 | Blender 5.3 | Run in a fresh background session
-# MIT-0 OR 0BSD. See LICENSE-mit-0.md or LICENSE-0bsd.md.
+# SPDX-License-Identifier: MIT-0 OR 0BSD OR CC0-1.0
+# See LICENSE-mit-0.md, LICENSE-0bsd.md, or LICENSE-cc0.md.
 import bpy as b, bmesh, random,sys
 from math import *
 from mathutils import Vector as V

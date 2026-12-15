@@ -28,4 +28,4 @@ Retirez le `-- build` final pour exporter également six PNG de 1920 × 1080. Le
 
 ## Licence
 
-[Apache 2.0 avec la permission supplémentaire No Attribution](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

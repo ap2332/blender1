@@ -28,4 +28,4 @@ blender -b --factory-startup -P Blender_Build_Script.py -- build
 
 ## 라이선스
 
-[No Attribution 추가 허가가 포함된 Apache 2.0](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

@@ -28,4 +28,4 @@ Rimuovi il `-- build` finale per esportare anche sei PNG da 1920 × 1080. Lo scr
 
 ## Licenza
 
-[Apache 2.0 con il permesso aggiuntivo No Attribution](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

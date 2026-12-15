@@ -28,4 +28,4 @@ Remove the final `-- build` to also export six 1920 × 1080 PNGs. The script cre
 
 ## License
 
-[Apache 2.0 with the additional No Attribution permission](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

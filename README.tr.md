@@ -28,4 +28,4 @@ Altı adet 1920 × 1080 PNG de dışa aktarmak için sondaki `-- build` ifadesin
 
 ## Lisans
 
-[Ek No Attribution izniyle Apache 2.0](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

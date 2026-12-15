@@ -28,4 +28,4 @@ Remova o `-- build` final para também exportar seis PNGs de 1920 × 1080. O scr
 
 ## Licença
 
-[Apache 2.0 com a permissão adicional No Attribution](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

@@ -28,4 +28,4 @@ Bỏ `-- build` ở cuối để xuất thêm sáu ảnh PNG 1920 × 1080. Tập
 
 ## Giấy phép
 
-[Apache 2.0 cùng quyền bổ sung No Attribution](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

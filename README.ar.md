@@ -28,4 +28,4 @@ blender -b --factory-startup -P Blender_Build_Script.py -- build
 
 ## الترخيص
 
-[Apache 2.0 مع إذن No Attribution الإضافي](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

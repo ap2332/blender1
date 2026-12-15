@@ -28,4 +28,4 @@ Entferne das abschließende `-- build`, um außerdem sechs PNGs mit 1920 × 1080
 
 ## Lizenz
 
-[Apache 2.0 mit der zusätzlichen Erlaubnis No Attribution](LICENSE.md)
+[MIT-0 OR 0BSD](LICENSE.md)

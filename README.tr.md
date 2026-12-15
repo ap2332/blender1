@@ -28,4 +28,4 @@ Altı adet 1920 × 1080 PNG de dışa aktarmak için sondaki `-- build` ifadesin
 
 ## Lisans
 
-[MIT-0 OR 0BSD](LICENSE.md)
+[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)

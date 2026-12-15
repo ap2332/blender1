@@ -28,4 +28,4 @@ Entferne das abschließende `-- build`, um außerdem sechs PNGs mit 1920 × 1080
 
 ## Lizenz
 
-[MIT-0 OR 0BSD](LICENSE.md)
+[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)

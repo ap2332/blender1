@@ -28,4 +28,4 @@ Quita el `-- build` final para exportar también seis PNG de 1920 × 1080. El sc
 
 ## Licencia
 
-[MIT-0 OR 0BSD](LICENSE.md)
+[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)
